@@ -1,10 +1,13 @@
+pub mod burn_staked_nft;
+pub mod claim_rewards;
 pub mod create_collection;
-pub mod mint_nft;
 pub mod init_config;
+pub mod mint_nft;
 pub mod stake;
+pub mod staked_nft;
 pub mod unstake;
 pub use create_collection::*;
-pub use mint_nft::*;
 pub use init_config::*;
+pub use mint_nft::*;
 pub use stake::*;
-pub use unstake::*;
+pub use staked_nft::*;

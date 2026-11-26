@@ -1,12 +1,11 @@
 [toolchain]
-package_manager = "yarn"
 
 [features]
 resolution = true
 skip-lint = false
 
 [programs.localnet]
-nft_staking_core = "72Zim5YCQs4goV9mhSAJJwGL4ELgNjjmkKxWC3dSmgGZ"
+nft_staking_core = "E2nH6MZDjnY2vGT9j81nDMkUHehQdhfxfgLhxXiVupCR"
 
 [registry]
 url = "https://api.apr.dev"
@@ -16,4 +15,4 @@ cluster = "localnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
-test = "yarn run ts-mocha -p ./tsconfig.json -t 1000000 \"tests/**/*.ts\""
+test = "cargo build-sbf --arch v0 && cargo test"
