@@ -28,3 +28,7 @@ mpl-core = { version = "0.11.1", features = ["anchor"] }
 
 [lints.rust]
 unexpected_cfgs = { level = "warn", check-cfg = ['cfg(target_os, values("solana"))'] }
+
+[dev-dependencies]
+litesvm = "0.7.1"
+solana-sdk = "2.3.1"
